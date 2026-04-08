@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Secure checkout</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input type="search" placeholder="Search affordable study items..." data-search-target="products.html" aria-label="Search products">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill">Checkout</span>
+        <h2 class="section-title">Complete your order with a secure payment flow</h2>
+      </div>
+    </section>
+    <section>
+      <div class="container checkout-layout">
+        <div class="checkout-card">
+          <h3>Shipping and Payment</h3>
+          <form data-checkout-form style="display: grid; gap: 1rem; margin-top: 1rem;">
+            <label class="field">
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Enter your full name" required>
+            </label>
+            <label class="field">
+              <span>Address</span>
+              <textarea name="address" placeholder="Enter hostel or home address" required></textarea>
+            </label>
+            <label class="field">
+              <span>Payment method</span>
+              <select name="payment" data-payment-method required>
+                <option value="">Select payment method</option>
+                <option>UPI</option>
+                <option>Cash on Delivery</option>
+                <option>Card Payment</option>
+              </select>
+            </label>
+            <div class="payment-panel hide" data-card-panel>
+              <div class="payment-panel-head">
+                <strong>Card details</strong>
+                <span class="muted">Secure card details</span>
+              </div>
+              <div class="payment-grid">
+                <label class="field">
+                  <span>Name on card</span>
+                  <input name="card_name" type="text" placeholder="Enter card holder name">
+                </label>
+                <label class="field">
+                  <span>Card number</span>
+                  <input name="card_number" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456">
+                </label>
+                <label class="field">
+                  <span>Expiry</span>
+                  <input name="card_expiry" type="text" maxlength="5" placeholder="MM/YY">
+                </label>
+                <label class="field">
+                  <span>CVV</span>
+                  <input name="card_cvv" type="password" inputmode="numeric" maxlength="3" placeholder="123">
+                </label>
+              </div>
+            </div>
+            <div class="payment-panel hide" data-upi-panel>
+              <div class="payment-panel-head">
+                <strong>UPI QR payment</strong>
+                <span class="muted">Scan the QR to continue</span>
+              </div>
+              <div class="upi-layout">
+                <img data-upi-qr alt="Generated UPI QR code">
+                <div class="upi-copy">
+                  <p class="muted">UPI ID</p>
+                  <strong data-upi-id>student.smart@upi</strong>
+                  <p class="muted" style="margin-top: 1rem;">Amount</p>
+                  <strong data-upi-amount>Rs. 0</strong>
+                  <label class="field" style="margin-top: 1rem;">
+                    <span>UPI transaction reference</span>
+                    <input name="upi_reference" type="text" placeholder="Enter UPI reference ID">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <button class="btn" type="submit">Place Order</button>
+          </form>
+        </div>
+        <aside class="summary-card">
+          <h3>Order summary</h3>
+          <div style="display: grid; gap: 1rem; margin-top: 1rem;" data-checkout-summary></div>
+          <div class="floating-panel" style="margin-top: 1rem;">
+            <strong>Recent orders</strong>
+            <div style="display: grid; gap: 0.8rem; margin-top: 0.8rem;" data-recent-orders></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="muted">A clean checkout flow with card, UPI, and cash-on-delivery options designed for a smooth shopping experience.</p>
+      <div class="footer-links">
+        <a href="cart.html">Back to cart</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="products.html">Continue shopping</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+

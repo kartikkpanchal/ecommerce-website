@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sports Zone is the sports module inside Student Smart Market, featuring cricket, football, gym gear, and sports shoes.">
+  <title>Sports Zone | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Same store, now with Sports Zone</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a class="active" href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input data-sports-search type="search" placeholder="Search sports items only..." aria-label="Search sports items">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sports-hero">
+      <div class="container sports-hero-grid">
+        <div class="sports-panel sports-hero-panel reveal">
+          <span class="pill">Sports Store Module</span>
+          <h2 class="sports-hero-title">Sports Zone for active students and campus teams</h2>
+          <p class="sports-hero-copy">A dedicated sports storefront inside Student Smart Market with a different visual theme, animated product discovery, quick view, and the same shared cart experience.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#sports-catalog">Shop Sports Gear</a>
+            <a class="btn-outline" href="#trending-gear">Trending Sports Gear</a>
+          </div>
+          <div class="hero-metrics" style="margin-top: 1.8rem;">
+            <div class="metric">
+              <strong>4</strong>
+              <span>Core categories</span>
+            </div>
+            <div class="metric">
+              <strong>15+</strong>
+              <span>Sports products</span>
+            </div>
+            <div class="metric">
+              <strong>1 cart</strong>
+              <span>Shared checkout flow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sports-floating-stage reveal">
+          <div class="sports-orbit-ring"></div>
+          <div class="sports-hero-ball"></div>
+          <div data-sports-hero-focus></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <span class="pill">Sports categories</span>
+        <h2 class="section-title">Built for cricket, football, fitness, and sportswear needs</h2>
+        <div class="sports-category-grid" style="margin-top: 1.5rem;">
+          <article class="sports-category-card">
+            <h3>Cricket</h3>
+            <p class="muted">Bats, practice kits, gloves, and match-day essentials.</p>
+          </article>
+          <article class="sports-category-card">
+            <h3>Football</h3>
+            <p class="muted">Match balls, boots, and field-ready training gear.</p>
+          </article>
+          <article class="sports-category-card">
+            <h3>Gym Equipment</h3>
+            <p class="muted">Dumbbells, mats, duffels, and compact fitness accessories.</p>
+          </article>
+          <article class="sports-category-card">
+            <h3>Sports Shoes</h3>
+            <p class="muted">Running and field shoes with comfortable performance-first design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="trending-gear">
+      <div class="container">
+        <span class="pill">Trending Sports Gear</span>
+        <h2 class="section-title">Animated slider for standout products</h2>
+        <div class="sports-slider" data-sports-trending style="margin-top: 1.4rem;"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sports-catalog">
+      <div class="container">
+        <div class="sports-panel reveal">
+          <div class="sports-tools">
+            <div>
+              <span class="pill">Sports catalog</span>
+              <h2 class="section-title" style="margin-top: 0.8rem;">Search, filter, quick view, and add to cart</h2>
+            </div>
+            <div class="sports-search-wrap">
+              <label class="field">
+                <span>Category</span>
+                <select data-sports-category>
+                  <option value="All">All categories</option>
+                  <option value="Cricket">Cricket</option>
+                  <option value="Football">Football</option>
+                  <option value="Gym Equipment">Gym Equipment</option>
+                  <option value="Sports Shoes">Sports Shoes</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Sort by</span>
+                <select data-sports-sort>
+                  <option value="featured">Featured</option>
+                  <option value="newest">Newest</option>
+                  <option value="best-value">Best Value</option>
+                  <option value="trending">Trending</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span class="muted" data-sports-summary>0 sports items found</span>
+        </div>
+        <div class="sports-grid reveal" data-sports-grid style="margin-top: 1.5rem;"></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <span class="pill">Recommended for You</span>
+        <h2 class="section-title">Smart picks based on your sports interactions</h2>
+        <p class="section-copy">Recommendations update from your quick views and add-to-cart clicks to make discovery feel smarter and more personal.</p>
+        <div class="sports-grid" data-sports-recommended style="margin-top: 1.5rem;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h2>Student Smart Market</h2>
+            <small>Owner identity and footer shared across all modules</small>
+          </div>
+        </div>
+        <p class="muted">Sports Zone shares the same brand, cart flow, and smooth shopping experience.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Main store</a>
+        <a href="products.html">Student essentials</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="cart.html">Cart</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sports-modal" data-sports-modal>
+    <div class="sports-modal-box">
+      <button class="btn-outline sports-modal-close" type="button" data-sports-close>Close</button>
+      <div class="sports-modal-layout" data-sports-modal-content></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+

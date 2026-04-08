@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Your cart</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a class="active" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input type="search" placeholder="Search affordable study items..." data-search-target="products.html" aria-label="Search products">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill">Shopping cart</span>
+        <h2 class="section-title">Review items,and continue to checkout</h2>
+      </div>
+    </section>
+    <section>
+      <div class="container cart-layout">
+        <div class="cart-card" data-cart-items></div>
+        <aside class="summary-card">
+          <h3>Order summary</h3>
+          <div style="display: grid; gap: 1rem; margin-top: 1rem;" data-cart-summary></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="muted">Your cart stays ready while you browse books, gadgets, essentials, and sports gear.</p>
+      <div class="footer-links">
+        <a href="products.html">Add more products</a>
+        <a href="sports.html">Shop sports</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+

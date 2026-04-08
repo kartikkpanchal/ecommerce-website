@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Join the student marketplace</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a class="active" href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input type="search" placeholder="Search affordable study items..." data-search-target="products.html" aria-label="Search products">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill">Account access</span>
+        <h2 class="section-title">Create an account, sign in quickly, and continue shopping</h2>
+        <p class="section-copy" data-auth-status>You are not signed in yet. Use the forms below to continue.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container auth-layout">
+        <div class="auth-card">
+          <div class="auth-switch">
+            <h3>Login</h3>
+            <span class="pill">Welcome back</span>
+          </div>
+          <form data-login-form>
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="student@email.com" required>
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" placeholder="Enter password" required>
+            </label>
+            <button class="btn" type="submit">Login</button>
+          </form>
+        </div>
+
+        <div class="auth-card">
+          <div class="auth-switch">
+            <h3>Register</h3>
+            <span class="pill">Create account</span>
+          </div>
+          <form data-register-form>
+            <label class="field">
+              <span>Full name</span>
+              <input name="name" type="text" placeholder="Enter your name" required>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input name="email" type="email" placeholder="student@email.com" required>
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input name="password" type="password" placeholder="Create password" required>
+            </label>
+            <button class="btn" type="submit">Create Account</button>
+          </form>
+          <button class="btn-outline" type="button" data-logout style="margin-top: 1rem;">Logout</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="muted">A polished entry point for discovering affordable student products with ease.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="products.html">Shop now</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

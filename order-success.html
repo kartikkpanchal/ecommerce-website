@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Success | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Order confirmation</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input type="search" placeholder="Search affordable study items..." data-search-target="products.html" aria-label="Search products">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill">Order status</span>
+        <h2 class="section-title">Your order is confirmed</h2>
+        <p class="section-copy">Keep track of every step from placement to delivery and download your receipt anytime.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container" data-order-success></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="muted">This confirmation page gives you a clear summary of your order, receipt, and tracking progress.</p>
+      <div class="footer-links">
+        <a href="products.html">Continue shopping</a>
+        <a href="sports.html">Visit Sports Zone</a>
+        <a href="checkout.html">Back to checkout</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+

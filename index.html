@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Smart Market helps students shop affordable books, notes, gadgets, hostel items, and sports gear in one clean marketplace.">
+  <title>Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html" aria-label="Student Smart Market home">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Buy smart. Save more.</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a class="active" href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input type="search" placeholder="Search affordable study items..." data-search-target="products.html" aria-label="Search affordable study items">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <div class="subnav">
+    <div class="container subnav-track">
+      <a href="#categories">Categories</a>
+      <a href="#deals">Student Deals</a>
+      <a href="#ai-picks">AI Picks</a>
+      <a href="#budget-match">Budget Match</a>
+      <a href="#reviews">Reviews</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid reveal">
+        <div class="hero-card">
+          <span class="pill">Student-first marketplace</span>
+          <h2>Affordable Essentials for Every Student</h2>
+          <p>Discover budget-friendly books, notes, gadgets, hostel must-haves, and sports gear in one polished marketplace designed for campus life.</p>
+          <div class="hero-actions">
+            <a class="btn" href="products.html">Explore Products</a>
+            <a class="btn-outline" href="sports.html">Visit Sports Zone</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>2k+</strong>
+              <span>Student buyers</span>
+            </div>
+            <div class="metric">
+              <strong>30+</strong>
+              <span>Curated essentials</span>
+            </div>
+            <div class="metric">
+              <strong>4.8/5</strong>
+              <span>Average rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="hero-visual-stage">
+            <div class="hero-visual-card large">
+              <img src="assets/student/book.svg" alt="Student books and notes">
+              <div class="hero-visual-copy">
+                <span class="pill">Student Deals</span>
+                <strong>Books, notes, and gadgets picked for campus life</strong>
+              </div>
+            </div>
+            <div class="hero-visual-grid">
+              <div class="hero-visual-card">
+                <img src="assets/student/calculator.svg" alt="Calculator and gadgets">
+              </div>
+              <div class="hero-visual-card">
+                <img src="assets/student/lamp.svg" alt="Study lamp and room essentials">
+              </div>
+              <div class="hero-visual-card note">
+                <strong>Less clutter, better focus</strong>
+                <p>Clean layouts, affordable essentials, and one shared cart across study and sports shopping.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <span class="pill">Featured categories</span>
+        <h2 class="section-title">Everything a student needs in one clean marketplace</h2>
+        <p class="section-copy">From semester prep to hostel setup, Student Smart Market helps students find essentials without overspending.</p>
+        <div class="category-grid reveal" style="margin-top: 1.8rem;">
+          <article class="category-card">
+            <div class="icon-bubble">BK</div>
+            <h3>Books</h3>
+            <p>Exam-focused textbooks, revision books, and semester-friendly references.</p>
+          </article>
+          <article class="category-card">
+            <div class="icon-bubble">NT</div>
+            <h3>Notes</h3>
+            <p>Handwritten and concise notes designed for quick revision before internals and finals.</p>
+          </article>
+          <article class="category-card">
+            <div class="icon-bubble">GD</div>
+            <h3>Gadgets</h3>
+            <p>Useful study gadgets like calculators, power banks, lamps, and accessories.</p>
+          </article>
+          <article class="category-card">
+            <div class="icon-bubble">HS</div>
+            <h3>Hostel Items</h3>
+            <p>Compact, practical room essentials for organized and comfortable student living.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="deals">
+      <div class="container">
+        <span class="pill">Student Deals</span>
+        <h2 class="section-title">Discounted products that fit a real student budget</h2>
+        <p class="section-copy">Smart pricing, genuine utility, and strong labels make the marketplace feel polished and trustworthy.</p>
+        <div class="product-grid reveal" data-student-deals style="margin-top: 1.8rem;"></div>
+      </div>
+    </section>
+
+    <section class="section" id="ai-picks">
+      <div class="container">
+        <div class="feature-banner light category-card glow-card reveal">
+          <span class="pill">AI Recommended for You</span>
+          <h2 class="section-title">Popular choices based on what students usually buy together</h2>
+          <p class="section-copy">Highlighted picks with strong ratings, practical value, and student-friendly pricing.</p>
+        </div>
+        <div class="product-grid reveal" data-ai-recommended style="margin-top: 1.8rem;"></div>
+      </div>
+    </section>
+
+    <section class="section" id="budget-match">
+      <div class="container premium-grid">
+        <div class="category-card glow-card reveal">
+          <span class="pill">Unique Feature</span>
+          <h2 class="section-title">Smart Budget Match</h2>
+          <p class="section-copy">A quick recommendation widget that suggests the best student products based on budget and need.</p>
+          <div class="budget-match">
+            <label class="field">
+              <span>Your budget</span>
+              <select data-budget-match-price>
+                <option value="500">Under Rs. 500</option>
+                <option value="1000">Under Rs. 1000</option>
+                <option value="2000">Under Rs. 2000</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Looking for</span>
+              <select data-budget-match-category>
+                <option value="All">Anything useful</option>
+                <option value="Books">Books</option>
+                <option value="Notes">Notes</option>
+                <option value="Gadgets">Gadgets</option>
+                <option value="Hostel Items">Hostel Items</option>
+                <option value="Accessories">Accessories</option>
+              </select>
+            </label>
+            <div class="budget-match-result" data-budget-match-result></div>
+          </div>
+        </div>
+        <div class="floating-panel reveal">
+          <span class="pill">Why it feels polished</span>
+          <div class="feature-points" style="margin-top: 1rem;">
+            <div class="feature-point">
+              <div class="icon-bubble">FX</div>
+              <div><strong>Smooth motion</strong><span class="muted">Soft reveal animations and elevated hover states across the experience.</span></div>
+            </div>
+            <div class="feature-point">
+              <div class="icon-bubble">AI</div>
+              <div><strong>Smart interactions</strong><span class="muted">AI assistant and budget match features make shopping faster and more personalized.</span></div>
+            </div>
+            <div class="feature-point">
+              <div class="icon-bubble">UI</div>
+              <div><strong>Responsive navigation</strong><span class="muted">Mobile navigation and section links improve movement through the site.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <span class="pill">Testimonials</span>
+        <h2 class="section-title">Student reviews that build marketplace trust</h2>
+        <div class="testimonial-grid reveal" style="grid-template-columns: repeat(3, 1fr); margin-top: 1.8rem;">
+          <article class="testimonial-card" style="padding: 1.4rem;">
+            <h3>Priya, MCA Final Year</h3>
+            <p>"The notes section feels exactly like something students would actually use before exams. Clean design and realistic pricing too."</p>
+          </article>
+          <article class="testimonial-card" style="padding: 1.4rem;">
+            <h3>Rahul, B.Tech CSE</h3>
+            <p>"The cart and checkout flow make this feel like a well-crafted shopping platform with a smooth and reliable user experience."</p>
+          </article>
+          <article class="testimonial-card" style="padding: 1.4rem;">
+            <h3>Aisha, Hostel Resident</h3>
+            <p>"The hostel essentials and budget labels are a nice touch. It clearly feels designed for students, not generic online shopping."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h2>Student Smart Market</h2>
+            <small>Affordable study shopping for modern campuses</small>
+          </div>
+        </div>
+        <p class="muted">Contact: hello@studentsmartmarket.in | +91 98765 43210</p>
+      </div>
+      <div class="footer-links">
+        <a href="products.html">Browse products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="auth.html">Login / Register</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+

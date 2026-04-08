@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse affordable student products with category, price, search, and sorting options.">
+  <title>Products | Student Smart Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-head">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">SS</div>
+          <div>
+            <h1>Student Smart Market</h1>
+            <small>Budget-friendly shopping for students</small>
+          </div>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation">Menu</button>
+      </div>
+      <nav class="nav-links" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="wishlist.html">Wishlist (<span data-wishlist-count>0</span>)</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="orders.html">Orders</a>
+        <a href="auth.html" data-user-greeting>Login</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark Mode</button>
+        <label class="smart-search">
+          <span class="search-badge">Search</span>
+          <input data-products-search type="search" placeholder="Search affordable study items..." aria-label="Search products">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <div class="container">
+        <span class="pill">Explore products</span>
+        <h2 class="section-title">Affordable study items</h2>
+        <p class="section-copy">Browse books, notes, gadgets, hostel items, and accessories with search, price filters, and helpful labels.</p>
+        <div class="page-hero-gallery">
+          <div class="page-hero-tile">
+            <img src="assets/student/book.svg" alt="Books">
+          </div>
+          <div class="page-hero-tile">
+            <img src="assets/student/notes.svg" alt="Notes">
+          </div>
+          <div class="page-hero-tile">
+            <img src="assets/student/device.svg" alt="Student gadgets">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container filters-layout">
+        <aside class="filter-card">
+          <h3>Filters</h3>
+          <div class="filter-group">
+            <label class="field">
+              <span>Category</span>
+              <select data-filter-category>
+                <option>All</option>
+                <option>Books</option>
+                <option>Notes</option>
+                <option>Gadgets</option>
+                <option>Hostel Items</option>
+                <option>Accessories</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Price range</span>
+              <select data-filter-price>
+                <option value="all">All prices</option>
+                <option value="500">Under Rs. 500</option>
+                <option value="1000">Under Rs. 1000</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Sort by</span>
+              <select data-filter-sort>
+                <option value="featured">Featured</option>
+                <option value="newest">Newest</option>
+                <option value="best-value">Best Value</option>
+                <option value="trending">Trending</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </label>
+            <div class="floating-panel">
+              <strong>Helpful labels</strong>
+              <p class="muted">Products include labels such as Budget Pick, Best for Students, 20% OFF, and Top Rated.</p>
+            </div>
+          </div>
+        </aside>
+
+        <div>
+          <div class="results-meta">
+            <span class="muted" data-products-summary>0 products found</span>
+          </div>
+          <div class="product-grid" data-products-grid style="margin-top: 1rem;"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="muted">Student Smart Market is built to make affordable student shopping simple and reliable.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sports.html">Sports Zone</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="auth.html">Register</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
